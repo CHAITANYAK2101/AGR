@@ -1,0 +1,102 @@
+.compare-page {
+  --cmp-bg: #f6f8fb;
+  --cmp-card: #ffffff;
+  --cmp-border: rgba(0, 0, 0, 0.08);
+  --cmp-muted: rgba(0, 0, 0, 0.6);
+  --cmp-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+}
+
+.compare-hero .compare-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #198754, #4ccf84);
+  color: #fff;
+  box-shadow: var(--cmp-shadow);
+}
+
+.compare-toolbar {
+  border: 1px solid var(--cmp-border);
+  background: var(--cmp-card);
+  border-radius: 14px;
+}
+
+.compare-table-wrap {
+  border: 1px solid var(--cmp-border);
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--cmp-card);
+}
+
+.compare-table {
+  background: var(--cmp-card);
+}
+
+.compare-thead th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: linear-gradient(180deg, #ffffff, #fbfbfb);
+  border-bottom: 1px solid var(--cmp-border);
+}
+
+.compare-attr-col {
+  width: 220px;
+}
+
+.compare-product-col {
+  min-width: 320px;
+}
+
+.compare-product-card .compare-product-title {
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.compare-product-card .compare-price {
+  margin-top: 2px;
+  font-weight: 800;
+  color: #198754;
+}
+
+.compare-thumb {
+  width: 86px;
+  height: 86px;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--cmp-border);
+  background: #f2f4f7;
+  flex: 0 0 auto;
+}
+
+.compare-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.compare-empty {
+  color: var(--cmp-muted);
+}
+
+.compare-section {
+  background: #f3f6ff;
+  border-top: 1px solid var(--cmp-border);
+  border-bottom: 1px solid var(--cmp-border);
+}
+
+.compare-attr {
+  background: #fcfcfd;
+}
+
+.compare-cell {
+  background: #ffffff;
+}
+
+.compare-table tbody tr:nth-child(even) .compare-cell {
+  background: #fcfdff;
+}
+

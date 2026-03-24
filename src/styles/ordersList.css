@@ -1,0 +1,337 @@
+/* Orders hub — premium agri-commerce aesthetic */
+.orders-hub {
+  --oh-bg: #f4faf6;
+  --oh-surface: #ffffff;
+  --oh-border: rgba(15, 23, 42, 0.08);
+  --oh-shadow: 0 20px 50px rgba(15, 23, 42, 0.08);
+  --oh-green: #0f6b3d;
+  --oh-green-mid: #1a9d5c;
+  --oh-green-soft: rgba(26, 157, 92, 0.12);
+  --oh-gold: #c9a227;
+  --oh-text: #0f172a;
+  --oh-muted: #64748b;
+  min-height: 100vh;
+  padding: 1.25rem 0 3rem;
+  background:
+    radial-gradient(1000px 520px at 8% -10%, rgba(26, 157, 92, 0.18), transparent 55%),
+    radial-gradient(800px 480px at 92% 0%, rgba(201, 162, 39, 0.12), transparent 50%),
+    var(--oh-bg);
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  color: var(--oh-text);
+}
+
+.orders-hub .oh-hero {
+  border-radius: 22px;
+  border: 1px solid var(--oh-border);
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(248, 252, 249, 0.98) 45%, rgba(255, 251, 240, 0.92) 100%);
+  box-shadow: var(--oh-shadow);
+  overflow: hidden;
+  position: relative;
+}
+
+.orders-hub .oh-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 5 L35 25 L55 30 L35 35 L30 55 L25 35 L5 30 L25 25 Z' fill='%231a9d5c' fill-opacity='0.04'/%3E%3C/svg%3E");
+  opacity: 0.9;
+  pointer-events: none;
+}
+
+.orders-hub .oh-hero-inner {
+  position: relative;
+  z-index: 1;
+  padding: 1.5rem 1.75rem;
+}
+
+@media (min-width: 768px) {
+  .orders-hub .oh-hero-inner {
+    padding: 2rem 2.25rem;
+  }
+}
+
+.orders-hub .oh-title {
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+  color: var(--oh-text);
+  margin-bottom: 0.35rem;
+}
+
+.orders-hub .oh-sub {
+  color: var(--oh-muted);
+  font-size: 0.95rem;
+  max-width: 36rem;
+}
+
+.orders-hub .oh-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.45rem 0.85rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border: 1px solid var(--oh-border);
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  color: var(--oh-muted);
+}
+
+.orders-hub .oh-chip-strong {
+  border-color: rgba(26, 157, 92, 0.35);
+  background: var(--oh-green-soft);
+  color: var(--oh-green);
+}
+
+.orders-hub .oh-toggle-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1.25rem;
+}
+
+.orders-hub .oh-toggle {
+  border: 2px solid var(--oh-border);
+  background: #fff;
+  color: var(--oh-muted);
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding: 0.65rem 1.15rem;
+  border-radius: 12px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s, color 0.15s;
+}
+
+.orders-hub .oh-toggle:hover {
+  border-color: rgba(26, 157, 92, 0.35);
+  color: var(--oh-green);
+}
+
+.orders-hub .oh-toggle.active {
+  border-color: var(--oh-green-mid);
+  background: linear-gradient(135deg, rgba(26, 157, 92, 0.14), rgba(15, 107, 61, 0.08));
+  color: var(--oh-green);
+  box-shadow: 0 8px 24px rgba(26, 157, 92, 0.15);
+}
+
+.orders-hub .oh-kpi-row {
+  margin-top: 1.25rem;
+}
+
+.orders-hub .oh-kpi {
+  border-radius: 16px;
+  border: 1px solid var(--oh-border);
+  background: var(--oh-surface);
+  padding: 1rem 1.1rem;
+  height: 100%;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+}
+
+.orders-hub .oh-kpi-label {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--oh-muted);
+  font-weight: 700;
+}
+
+.orders-hub .oh-kpi-value {
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--oh-text);
+  line-height: 1.2;
+}
+
+.orders-hub .oh-search {
+  border-radius: 14px;
+  border: 1px solid var(--oh-border);
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+}
+
+.orders-hub .oh-search .form-control {
+  border: none;
+  padding: 0.75rem 1rem;
+}
+
+.orders-hub .oh-order-card {
+  border-radius: 20px;
+  border: 1px solid var(--oh-border);
+  background: var(--oh-surface);
+  box-shadow: var(--oh-shadow);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.orders-hub .oh-order-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 24px 56px rgba(15, 23, 42, 0.1);
+}
+
+.orders-hub .oh-order-head {
+  padding: 1.1rem 1.25rem;
+  border-bottom: 1px solid var(--oh-border);
+  background: linear-gradient(180deg, rgba(248, 252, 249, 0.9), #fff);
+}
+
+.orders-hub .oh-order-id {
+  font-family: ui-monospace, monospace;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--oh-muted);
+}
+
+.orders-hub .oh-order-body {
+  padding: 1.15rem 1.25rem 1.35rem;
+}
+
+.orders-hub .oh-items-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.8rem;
+  color: var(--oh-muted);
+  background: rgba(15, 23, 42, 0.04);
+  padding: 0.35rem 0.65rem;
+  border-radius: 10px;
+  margin-right: 0.35rem;
+  margin-bottom: 0.35rem;
+}
+
+.orders-hub .oh-price {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--oh-green);
+  letter-spacing: -0.02em;
+}
+
+.orders-hub .oh-section-label {
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--oh-muted);
+  font-weight: 800;
+  margin-bottom: 0.35rem;
+}
+
+.orders-hub .oh-address {
+  font-size: 0.88rem;
+  color: var(--oh-text);
+  line-height: 1.45;
+}
+
+.orders-hub .oh-progress-wrap {
+  margin-top: 0.75rem;
+  padding-top: 0.85rem;
+  border-top: 1px dashed var(--oh-border);
+}
+
+.orders-hub .oh-actions-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--oh-border);
+}
+
+.orders-hub .oh-btn-accept {
+  font-weight: 700;
+  border-radius: 12px;
+  padding: 0.45rem 1rem;
+}
+
+.orders-hub .oh-btn-reject {
+  font-weight: 700;
+  border-radius: 12px;
+  padding: 0.45rem 1rem;
+}
+
+.orders-hub .oh-empty {
+  text-align: center;
+  padding: 3rem 1.5rem;
+  border-radius: 20px;
+  border: 2px dashed var(--oh-border);
+  background: rgba(255, 255, 255, 0.6);
+}
+
+.orders-hub .oh-empty-icon {
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 1rem;
+  border-radius: 20px;
+  background: var(--oh-green-soft);
+  display: grid;
+  place-items: center;
+  color: var(--oh-green);
+  font-size: 1.75rem;
+}
+
+.orders-hub .oh-modal .modal-content {
+  border-radius: 18px;
+  border: 1px solid var(--oh-border);
+  overflow: hidden;
+}
+
+.orders-hub .oh-modal .modal-header {
+  background: linear-gradient(135deg, rgba(26, 157, 92, 0.1), rgba(201, 162, 39, 0.06));
+  border-bottom: 1px solid var(--oh-border);
+}
+
+.orders-hub .oh-admin-panel {
+  border-radius: 16px;
+  border: 1px solid var(--oh-border);
+  background: #fffbeb;
+  padding: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+/* Seller view accent */
+.orders-hub.seller-mode .oh-hero {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(255, 252, 245, 0.98) 50%, rgba(240, 253, 244, 0.95) 100%);
+}
+
+/* Realistic tracking: payment vs fulfilment + timeline */
+.orders-hub .oh-tracking-panel {
+  border-top: 1px dashed var(--oh-border);
+  padding-top: 0.75rem;
+}
+
+.orders-hub .oh-split-row:last-of-type {
+  border-bottom: none !important;
+}
+
+.orders-hub .oh-timeline-list {
+  position: relative;
+  padding-left: 0.5rem;
+}
+
+.orders-hub .oh-timeline-item {
+  position: relative;
+  padding-left: 1.25rem;
+  padding-bottom: 1rem;
+  border-left: 2px solid rgba(26, 157, 92, 0.25);
+  margin-left: 6px;
+}
+
+.orders-hub .oh-timeline-item:last-child {
+  border-left-color: transparent;
+  padding-bottom: 0;
+}
+
+.orders-hub .oh-timeline-dot {
+  position: absolute;
+  left: -7px;
+  top: 4px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--oh-green-mid);
+  border: 2px solid #fff;
+  box-shadow: 0 0 0 1px rgba(26, 157, 92, 0.35);
+}
+
+.orders-hub .oh-logistics-strip {
+  border-color: var(--oh-border) !important;
+}

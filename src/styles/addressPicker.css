@@ -1,0 +1,32 @@
+.address-picker {
+  --ap-border: rgba(0, 0, 0, 0.08);
+  --ap-shadow: 0 12px 30px rgba(16, 24, 40, 0.08);
+  --ap-card: #ffffff;
+}
+
+.address-card {
+  border: 1px solid var(--ap-border);
+  border-radius: 16px;
+  background: var(--ap-card);
+  box-shadow: var(--ap-shadow);
+  cursor: pointer;
+  transition: transform 120ms ease, border-color 120ms ease, box-shadow 120ms ease;
+}
+
+.address-card:hover {
+  transform: translateY(-1px);
+  border-color: rgba(25, 135, 84, 0.35);
+  box-shadow: 0 16px 40px rgba(16, 24, 40, 0.10);
+}
+
+.address-card--active {
+  border-color: rgba(25, 135, 84, 0.65);
+  box-shadow: 0 16px 40px rgba(25, 135, 84, 0.14);
+}
+
+.address-empty {
+  border: 1px dashed rgba(25, 135, 84, 0.35);
+  border-radius: 16px;
+  background: rgba(25, 135, 84, 0.04);
+}
+
